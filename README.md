@@ -1,5 +1,5 @@
 ![alt text](src/img.png)
 
 <!-- DAILY_SKY_START -->
-<p align="center"><sub>✺ 28 Nov 2026 • Double Cluster — Cluster / Nebula • best around 22:00 UTC+8 • 73° high • ~7,500 ly away</sub></p>
+<p align="center"><sub>☾ 29 Nov 2026 • Moon — Moon • best around 00:30 UTC+8 • 26° high • 66% illuminated • 367,000 km away</sub></p>
 <!-- DAILY_SKY_END -->
