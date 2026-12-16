@@ -1,5 +1,5 @@
 ![alt text](src/img.png)
 
 <!-- DAILY_SKY_START -->
-<p align="center"><sub>✺ 16 Dec 2026 • Pleiades · M45 — Cluster / Nebula • best around 22:30 UTC+8 • 74° high • 444 ly away</sub></p>
+<p align="center"><sub>☾ 17 Dec 2026 • Moon — Moon • best around 18:30 UTC+8 • 51° high • 52% illuminated • 384,000 km away</sub></p>
 <!-- DAILY_SKY_END -->
