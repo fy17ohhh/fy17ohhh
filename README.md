@@ -1,5 +1,5 @@
 ![alt text](src/img.png)
 
 <!-- DAILY_SKY_START -->
-<p align="center"><sub>✧ 20 Dec 2026 • Taurus — Constellation • best around 23:00 UTC+8 • 68° high</sub></p>
+<p align="center"><sub>◇ 21 Dec 2026 • Andromeda Galaxy · M31 — Galaxy • best around 19:00 UTC+8 • 88° high • 2.54 Mly away</sub></p>
 <!-- DAILY_SKY_END -->
