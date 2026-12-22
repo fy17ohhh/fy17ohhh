@@ -1,5 +1,5 @@
 ![alt text](src/img.png)
 
 <!-- DAILY_SKY_START -->
-<p align="center"><sub>✺ 22 Dec 2026 • Double Cluster — Cluster / Nebula • best around 20:30 UTC+8 • 73° high • ~7,500 ly away</sub></p>
+<p align="center"><sub>☾ 23 Dec 2026 • Moon — Moon • best around 00:00 UTC+8 • 77° high • 100% illuminated • 351,000 km away</sub></p>
 <!-- DAILY_SKY_END -->
